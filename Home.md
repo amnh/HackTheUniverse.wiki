@@ -21,13 +21,14 @@ We hope that this challenge wiki will act as a touchstone for other institutions
 
 ```
 AMNH presents Hack the Universe, the launch of BridgeUp: STEM
+
 When:  November 7 - 8, 2014
 Time:  6pm Friday – 9pm Saturday
 Location:  Hall of the Universe, American Museum of Natural History
 Theme:  Astrophysics and the Digital Universe
 ```
 
-**What:** AMNH is hosting its first-ever hackathon along with an afternoon of lightning talks and hands-on activities focused on the intersection of computer science and astrophysics. Dubbed "Hack the Universe," this is the launch event of BridgeUp: STEM, a new educational program focused on computer science for science and funded by a generous grant from the Helen Gurley Brown Trust. The event will invite the public to build applications for the Digital Universe data set starting Friday evening and working overnight. Demos will be part of a cocktail reception at the conclusion of the event on Saturday evening. Saturday afternoon will also feature lighting talks and hands-on activities for youth to introduce them to the applications of computer science and data visualization in the study of the stars.
+AMNH is hosting its first-ever hackathon along with an afternoon of lightning talks and hands-on activities focused on the intersection of computer science and astrophysics. Dubbed "Hack the Universe," this is the launch event of BridgeUp: STEM, a new educational program focused on computer science for science and funded by a generous grant from the Helen Gurley Brown Trust. The event will invite the public to build applications for the Digital Universe data set starting Friday evening and working overnight. Demos will be part of a cocktail reception at the conclusion of the event on Saturday evening. Saturday afternoon will also feature lighting talks and hands-on activities for youth to introduce them to the applications of computer science and data visualization in the study of the stars.
  
 **BridgeUp: STEM** is a new initiative focused on computer science in science at AMNH. Funded by a generous grant from the Helen Gurley Brown Revocable Trust, BridgeUp: STEM will launch a portfolio of programs spanning after-school education, public programming, post-baccalaureate fellowships, and teacher professional development. Hack the Universe is the first event for BridgeUp: STEM, showcasing the crucial role computer science plays in understanding our universe.
 
