@@ -28,7 +28,7 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 * [**NASA Missions**](https://github.com/amnh/HackTheUniverse/wiki/NASA-Missions): Create an app that layers NASA mission data on solar system data to visualize space missions. (difficult)
 
-* [**NASA Missions**](https://github.com/amnh/HackTheUniverse/wiki/): Oculus VR / LEAP / Google Cardboard app to visualize DU. (difficult)
+* [**DU in VR**](https://github.com/amnh/HackTheUniverse/wiki/DU-in-VR): Oculus VR / LEAP / Google Cardboard app to visualize DU. (difficult)
 
 * [**Dark Matter**](https://github.com/amnh/HackTheUniverse/wiki/Dark-Matter): Visualize dark matter - how do you visualize something that cannot be seen? (difficult)
 
