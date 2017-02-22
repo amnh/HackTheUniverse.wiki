@@ -18,7 +18,7 @@ _**The participants of Hack The Universe posing beneath the Hayden Planetarium**
 We hope that this challenge wiki will act as a touchstone for other institutions and serve as a guiding vision for the future of astronomy, astrophysics, and of museums. Within this wiki's pages you will find descriptions of challenges the Department of Astrophysics faces, as well as links to the open source solutions that were created by participants. Just check out each of the challenges for more detail!
 
 ---
-
+####(Original Event Text)
 ```
 AMNH presents Hack the Universe, the launch of BridgeUp: STEM
 
