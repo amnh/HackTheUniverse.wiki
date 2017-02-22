@@ -1,19 +1,17 @@
-## Welcome to the Hack The Universe Challenges wiki!
+##Welcome To The Hack The Universe Challenges wiki!
 
-Here you will find a variety of online resources you can use in the various challenges.
+* [Challenges](https://github.com/amnh/HackTheUniverse/wiki/Challenges)
+* [Hackathon Project Repositories](https://github.com/HackTheUniverse)
+* [Online Resources And Data Sets](https://github.com/amnh/HackTheUniverse/wiki/Online-Resources-And-Data-Sets)
+* [Code of Conduct](https://github.com/amnh/HackTheUniverse/blob/master/README.md)
 
-### Online Resources By Category
+---
 
-- [Dataset Resources](https://github.com/HacktheUniverse/Challenges/wiki/Dataset-Resources): This includes dataset locations, documentation on data formats, dataset APIs and their documentation, and programming libraries for various datasets.
+Held on November 8th to 9th, 2014 at the [American Museum of Natural History](http://www.amnh.org/), the **Hack The Universe** challenge was a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with [an after-school program for high school girls](http://www.amnh.org/learn-teach/grades-9-12/bridgeup-stem/brown-scholars) and underrepresented middle schoolers and the awarding of [annual fellowships](http://www.amnh.org/learn-teach/adults/bridgeup-stem/helen-fellowship) to women scientists to pursue their research at the museum.
 
-- [UI, Image, And Graphics Programming Resources](https://github.com/HacktheUniverse/Challenges/wiki/UI-Image-And-Graphics-Programming-Resources): Including links to Oculus, LEAP, d3, Processing, Kinect, and other user interface and graphics programming related resources. 
+![](https://github.com/amnh/HackTheUniverse/blob/master/images/winners.jpg)
+_**The participants of Hack The Universe posing beneath the Hayden Planetarium**_
 
-- [General Programming Resources](https://github.com/HacktheUniverse/Challenges/wiki/General-Programming-Resources): Resources here for various programming language references
+29 project teams built [29 working prototypes](https://github.com/HackTheUniverse/), working with the museum's Digital Universe dataset to create new visualizations,  helping to advance astronomy and astrophysics and working for the benefit of museums, galleries, libraries, and cultural institutions around the world (OpenGLAM). [Video demonstrations of their projects](https://www.youtube.com/watch?v=LQ0CJmSAUWE&list=PLCLLEQBZ5YrRlJSixcWcjJzgoYNrNkn6K) are available to view on YouTube!
 
-- [Astronomy And Astrophysics Resources](https://github.com/HacktheUniverse/Challenges/wiki/Astronomy-And-Astrophysics-Resources): Various resources for information about astronomy and astrophysics, including generic toolkits and programming libraries
-
-- [Miscellaneous Resources](https://github.com/HacktheUniverse/Challenges/wiki/Miscellaneous-Resources): Everything else! Information on challenges and solution ideas from NASA, the International Space Apps Challenge, Space Apps NYC, and other sources.
-
-Some of these links were compiled from Science Hack Day <a href="http://sciencehackday.pbworks.com/w/page/24499518/APIs">APIs</a> and <a href="http://sciencehackday.pbworks.com/w/page/24500475/Datasets">Datasets</a> as well as the <a href="http://www.astrobetter com/wiki/tiki-index.php?page=Wiki+Home">Astrobetter Wiki</a>.
-
-Please take part in [team brainstorming and discussion](https://github.com/HacktheUniverse/Challenges/wiki/Team-Brainstorming-and-Discussion!)!
+We hope that this challenge wiki will act as a touchstone for other institutions and serve as a guiding vision for the future of astronomy, astrophysics, and of museums. Within this wiki's pages you will find descriptions of challenges the Department of Astrophysics faces, as well as links to the open source solutions that were created by participants. Just check out each of the challenges for more detail!
