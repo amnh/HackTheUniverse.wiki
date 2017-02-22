@@ -1,4 +1,4 @@
-All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". The challenges are in the categories of **Education**, **Visualization**, and **Toolkit for Digital Universe**. The top of every challenge page has a listing of all the **Hackathon Projects** created to solve it.
+All challenge pages are listed below. The challenges are in the categories of **Education**, **Visualization**, and **Toolkit for Digital Universe**. The top of every challenge page has a listing of all the **Hackathon Projects** created to solve it.
 
 ---
 
