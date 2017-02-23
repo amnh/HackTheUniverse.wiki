@@ -2,6 +2,7 @@
 
 * [Parti-Face](https://github.com/HacktheUniverse/parti-face) and its [demo](https://www.youtube.com/watch?v=zT3I9K5akKI&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 * [Web Universe](https://github.com/HacktheUniverse/web-universe) and its [demo](https://www.youtube.com/watch?v=FOdJIaO3ZBg&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
+* [Vortex](https://github.com/HacktheUniverse/vortex) and its [demo](https://www.youtube.com/watch?v=BNRIlNOnMkk&feature=youtu.be)
 
 ##Background
 
