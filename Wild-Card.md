@@ -1,6 +1,7 @@
 ##Hackathon Projects
 
 * [Vote Space](https://github.com/HacktheUniverse/vote-space) and its [demo](https://www.youtube.com/watch?v=a-ASUkoMkmg&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
+* [Space Dragons in Outer Space](https://github.com/HacktheUniverse/space-dragons-in-outer-space) and its [demo](https://www.youtube.com/watch?v=DQK19yafER4&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
