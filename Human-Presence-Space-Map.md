@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* No projects
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+How far out into space have humans left their mark? For example: human space travel, man-made objects, first radio waves, first artificial light (electricity/fire), etc. Variation: Create an interactive quiz that poses and answers questions such as: What news broadcast from earth would you hear today at Alpha Centauri?
