@@ -4,6 +4,7 @@
 * [SkyMap ISS](https://github.com/HacktheUniverse/skymap-iss) and its [demo](https://www.youtube.com/watch?v=ljqW89BZqVE&feature=youtu.be)
 * [Project X](https://github.com/HacktheUniverse/project-x) and its [demo](https://www.youtube.com/watch?v=vzahEZRjT10&feature=youtu.be)
 * [Retrospector](https://github.com/HacktheUniverse/retrospector) and its [demo](https://www.youtube.com/watch?v=FcbuDtVyzdA&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
+* [Exocats](https://github.com/HacktheUniverse/exocats) and its [demo](https://www.youtube.com/watch?v=epskCxV9AFE&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
