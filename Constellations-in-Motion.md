@@ -1,6 +1,7 @@
 ##Hackathon Projects
 
 * [Constellation Deformation](https://github.com/HacktheUniverse/constellation-deformation) and its [demo](https://www.youtube.com/watch?v=TN3Mw38pmkQ&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
+* [StarFace](https://github.com/HacktheUniverse/custom-constellation) and its [demo](https://www.youtube.com/watch?v=L5FriQfPxKQ&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
