@@ -1,6 +1,6 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [Spaceploration](https://github.com/HacktheUniverse/spaceploration) and its [demo](https://www.youtube.com/watch?v=Bq8HqsMqrMM&feature=youtu.be)
 
 ##Background
 
