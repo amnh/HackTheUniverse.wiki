@@ -42,7 +42,7 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ##Toolkit for Digital Universe challenges
 
-* [**UI for DU**](https://github.com/amnh/HackTheUniverse/wiki/UI-for-DU): Create an improved user interface using Partiview as a guide. (difficult)
+* [**UI for DU**](https://github.com/amnh/HackTheUniverse/wiki/UI-for-DU): Create an improved user interface for navigating the Digital Universe. (difficult)
 
 * [**API for DU**](https://github.com/amnh/HackTheUniverse/wiki/API-for-DU): Build an API that outputs various data formats. (moderate)
 
