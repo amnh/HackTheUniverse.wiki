@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [XO-planet](https://github.com/HacktheUniverse/xo-planet) and its [demo](https://www.youtube.com/watch?v=lLIUGMDrXtk&feature=youtu.be)
+* [APOD for Chrome](https://github.com/HacktheUniverse/apod_chrome) and its [demo](https://www.youtube.com/watch?v=22RY6QoWLVM&feature=youtu.be)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+NASA has numerous API and data endpoints available for anyone in the world to use for any purpose. The Digital Universe dataset can be used in conjunction with any of those resources to create great visualizations. Consider also looking at the [SPICE toolkit](a href="http://naif.jpl.nasa.gov/naif/toolkit.html) for positioning of planets and spacecrafts.
