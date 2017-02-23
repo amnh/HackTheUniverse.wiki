@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [Parti-Face](https://github.com/HacktheUniverse/parti-face) and its [demo](https://www.youtube.com/watch?v=zT3I9K5akKI&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+The free version of the Digital Universe is distributed with Partiview, a highly sophisticated, but technically challenging program. It was written in C (mostly) by a programming genius at the National Center for Supercomputing Applications at the U Illinois. While Partiview is lightweight (about 1 MB), multi-platform, and powerful, it suffers from a UI that is foreign to the uninitiated. This challenge aims to reduce the learning curve by designing a UI that is familiar to the masses, and includes the advanced features of data and graphics manipulation necessary to explore the universe.
