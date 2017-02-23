@@ -42,22 +42,22 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ##Toolkit for Digital Universe challenges
 
-* [**UI for DU**](https://github.com/amnh/HackTheUniverse/wiki/UI-for-DU): Create an improved user interface for navigating the Digital Universe. (difficult)
+* [**UI for DU**](https://github.com/amnh/HackTheUniverse/wiki/UI-for-DU): Create an improved user interface for navigating the Digital Universe. (difficult) **(3 projects made)**
 
-* [**API for DU**](https://github.com/amnh/HackTheUniverse/wiki/API-for-DU): Build an API that outputs various data formats. (moderate)
+* [**API for DU**](https://github.com/amnh/HackTheUniverse/wiki/API-for-DU): Build an API that outputs various data formats. (moderate) **(1 project made)**
 
-* [**Mobile UX for DU**](https://github.com/amnh/HackTheUniverse/wiki/Mobile-UX-for-DU): Build a mobile framework to allow for complex graphics output. (difficult)
+* [**Mobile UX for DU**](https://github.com/amnh/HackTheUniverse/wiki/Mobile-UX-for-DU): Build a mobile framework to allow for complex graphics output. (difficult) **(1 project made)**
 
-* [**Build a Working Solar System**](https://github.com/amnh/HackTheUniverse/wiki/Build-a-Working-Solar-System): Integrate SPICE kernels and DU data to create a solar system simulation. (very difficult)
+* [**Build a Working Solar System**](https://github.com/amnh/HackTheUniverse/wiki/Build-a-Working-Solar-System): Integrate SPICE kernels and DU data to create a solar system simulation. (very difficult) **(No projects)**
 
-* [**Wiki of Resources**](https://github.com/amnh/HackTheUniverse/wiki/Wiki-of-Resources): Create a wiki that unifies the various databases, photos, apps, etc. of Department of Astrophysics research. (easy)
+* [**Wiki of Resources**](https://github.com/amnh/HackTheUniverse/wiki/Wiki-of-Resources): Create a wiki that unifies the various databases, photos, apps, etc. of Department of Astrophysics research. (easy) **(No projects)**
 
-* [**Scale Transitioning**](https://github.com/amnh/HackTheUniverse/wiki/Scale-Transitioning): Overcome the limitations of displaying large orders of magnitude transitions in scale when displaying DU data. (difficult)
+* [**Scale Transitioning**](https://github.com/amnh/HackTheUniverse/wiki/Scale-Transitioning): Overcome the limitations of displaying large orders of magnitude transitions in scale when displaying DU data. (difficult) **(No projects)**
 
-* [**Flight Status for Partiview**](https://github.com/amnh/HackTheUniverse/wiki/Flight-Status-for-Partiview): Display "flight data" showing how an exploration of the DU shows various violations of physics. (easy-moderate)
+* [**Flight Status for Partiview**](https://github.com/amnh/HackTheUniverse/wiki/Flight-Status-for-Partiview): Display "flight data" showing how an exploration of the DU shows various violations of physics. (easy-moderate) **(No projects)**
 
 ---
 
 ##Wild Card challenges
 
-* [**Wild Card**](https://github.com/amnh/HackTheUniverse/wiki/Wild-Card): Make anything you like related to space!
+* [**Wild Card**](https://github.com/amnh/HackTheUniverse/wiki/Wild-Card): Make anything you like related to space! **(5 projects made)**
