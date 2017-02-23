@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [planIt](https://github.com/HacktheUniverse/planit) and its [demo](https://www.youtube.com/watch?v=9Ub5_1z15sU&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+Mount some objects for the sun and planets; the sun would be about the size of a golf ball maybe, and the planets could literally be grains of sand, dust, poppy seeds, etc. Then create an app that uses augmented reality to magnify them when you approach, or use virtual reality to create representations of planetary bodies and let users explore them and their scale.
