@@ -1,7 +1,9 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [Transparent Matter](https://github.com/HacktheUniverse/transparent-matter) and its [demo](https://www.youtube.com/watch?v=npBUxnFUkm4&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+How do you visualize something that cannot be seen? Use this trillion particle simulation of the large scale structure of the universe to visualize how dark matter is distributed in the universe. It illustrates the evolution of the universe from the small fluctuations we see in the cosmic microwave background to today's cosmic structures, 13.7 billion years later.
+
+http://darksky.slac.stanford.edu/
