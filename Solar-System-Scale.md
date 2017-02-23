@@ -1,6 +1,7 @@
 ##Hackathon Projects
 
 * [planIt](https://github.com/HacktheUniverse/planit) and its [demo](https://www.youtube.com/watch?v=9Ub5_1z15sU&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
+* [Interstellar Telephone](https://github.com/HacktheUniverse/interstellar-telephone) and its [demo](https://www.youtube.com/watch?v=4CndEx8bIuQ&feature=youtu.be)
 
 ##Background
 
