@@ -1,6 +1,7 @@
 ##Hackathon Projects
 
 * [Star Date](https://github.com/HacktheUniverse/amnhvis) and its [demo](https://www.youtube.com/watch?v=EEZ-fD1n110&feature=youtu.be)
+* [Jelly Roll](https://github.com/HacktheUniverse/jelly-roll) and its [demo](https://www.youtube.com/watch?v=YckW7za7X20&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
