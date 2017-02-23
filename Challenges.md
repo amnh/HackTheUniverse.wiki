@@ -55,3 +55,9 @@ All challenge pages are listed below. The challenges are in the categories of **
 * [**Scale Transitioning**](https://github.com/amnh/HackTheUniverse/wiki/Scale-Transitioning): Overcome the limitations of displaying large orders of magnitude transitions in scale when displaying DU data. (difficult)
 
 * [**Flight Status for Partiview**](https://github.com/amnh/HackTheUniverse/wiki/Flight-Status-for-Partiview): Display "flight data" showing how an exploration of the DU shows various violations of physics. (easy-moderate)
+
+---
+
+##Wild Card challenges
+
+* [**Wild Card**](https://github.com/amnh/HackTheUniverse/wiki/Wild-Card): Make anything you like related to space!
