@@ -26,17 +26,17 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ##Visualization challenges
 
-* [**NASA Missions**](https://github.com/amnh/HackTheUniverse/wiki/NASA-Missions): Create an app that layers NASA mission data on solar system data to visualize space missions. (difficult)
+* [**NASA Missions**](https://github.com/amnh/HackTheUniverse/wiki/NASA-Missions): Create an app that layers NASA mission data on solar system data to visualize space missions. (difficult) **(5 projects made)**
 
-* [**DU in VR**](https://github.com/amnh/HackTheUniverse/wiki/DU-in-VR): Oculus VR / LEAP / Google Cardboard app to visualize DU. (difficult)
+* [**DU in VR**](https://github.com/amnh/HackTheUniverse/wiki/DU-in-VR): Oculus VR / LEAP / Google Cardboard app to visualize DU. (difficult) **(1 project made)**
 
-* [**Dark Matter**](https://github.com/amnh/HackTheUniverse/wiki/Dark-Matter): Visualize dark matter - how do you visualize something that cannot be seen? (difficult)
+* [**Dark Matter**](https://github.com/amnh/HackTheUniverse/wiki/Dark-Matter): Visualize dark matter - how do you visualize something that cannot be seen? (difficult) **(1 project made)**
 
-* [**Space Flight Dashboard**](https://github.com/amnh/HackTheUniverse/wiki/Space-Flight-Dashboard): Create a dashboard for Digital Universe that track real time and spacetime variables. (moderate)
+* [**Space Flight Dashboard**](https://github.com/amnh/HackTheUniverse/wiki/Space-Flight-Dashboard): Create a dashboard for Digital Universe that track real time and spacetime variables. (moderate) **(2 projects made)**
 
-* [**Eyes on Earth**](https://github.com/amnh/HackTheUniverse/wiki/Eyes-on-Earth): Create an app that visualizes Earth observing satellite positions and describes functionality. (moderate)
+* [**Eyes on Earth**](https://github.com/amnh/HackTheUniverse/wiki/Eyes-on-Earth): Create an app that visualizes Earth observing satellite positions and describes functionality. (moderate) **(1 project made)**
 
-* [**Human Presence Space Map**](https://github.com/amnh/HackTheUniverse/wiki/Human-Presence-Space-Map): How far out into space have humans left their mark? (easy)
+* [**Human Presence Space Map**](https://github.com/amnh/HackTheUniverse/wiki/Human-Presence-Space-Map): How far out into space have humans left their mark? (easy) **(No projects)**
 
 ---
 
