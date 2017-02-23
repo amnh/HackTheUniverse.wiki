@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [Jane On Mars](https://github.com/HacktheUniverse/jane_on_mars) and its [demo](https://www.youtube.com/watch?v=luPV2hblzR0&list=UUIuhq9LTleLC-GMdAOvvZcg&index=35)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+Set your target weight and learn which planet you need to move to achieve that weight without exercise or dieting! Unfortunately there may be some drawbacks to your new phone: sulfuric acid rain on Venus, no oxygen on Mars, etc.
