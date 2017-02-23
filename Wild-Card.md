@@ -1,1 +1,7 @@
-* []()
+##Hackathon Projects
+
+* [Vote Space](https://github.com/HacktheUniverse/vote-space) and its [demo](https://www.youtube.com/watch?v=a-ASUkoMkmg&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
+
+##Background
+
+Create anything you like relating to space. You may use any of the subjects or themes that are part of the current exhibitions in the hall. Be creative!
