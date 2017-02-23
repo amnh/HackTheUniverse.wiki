@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [UniVRse](https://github.com/HacktheUniverse/duvr) and its [demo](https://www.youtube.com/watch?v=dztVFTekfEU&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+Create an Oculus VR / LEAP / Google Cardboard app to visualize the Digital Universe. The data in DU naturally lends itself to the Oculus or any sort of VR environment. The goal of this challenge is to build an app that interfaces with the Oculus Rift or other system to visualize for VR-capable applications. (difficult)
