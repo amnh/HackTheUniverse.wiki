@@ -1,6 +1,7 @@
 ##Hackathon Projects
 
 * [XO-planet](https://github.com/HacktheUniverse/xo-planet) and its [demo](https://www.youtube.com/watch?v=lLIUGMDrXtk&feature=youtu.be)
+* [Space Trail](https://github.com/HacktheUniverse/space-pioneers) and its [demo](https://www.youtube.com/watch?v=QnCP1ZKy1oY&feature=youtu.be&list=UUIuhq9LTleLC-GMdAOvvZcg)
 
 ##Background
 
