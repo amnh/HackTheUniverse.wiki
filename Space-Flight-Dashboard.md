@@ -1,7 +1,7 @@
 ##Hackathon Projects
 
-* [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
+* [XO-planet](https://github.com/HacktheUniverse/xo-planet) and its [demo](https://www.youtube.com/watch?v=lLIUGMDrXtk&feature=youtu.be)
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
+Create a dashboard for Digital Universe that tracks real time and spacetime variables as you navigate the universe. e.g. lightyear distances versus lookback time, position and appearance of celestial bodies. Focus on speed, position, time since Big Bang.
