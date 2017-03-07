@@ -2,6 +2,7 @@
 
 * [Challenges](https://github.com/amnh/HackTheUniverse/wiki/Challenges)
 * [Hackathon Project Repositories](https://github.com/HackTheUniverse)
+* [Video demonstrations of Hack The Universe projects](https://www.youtube.com/watch?v=LQ0CJmSAUWE&list=PLCLLEQBZ5YrRlJSixcWcjJzgoYNrNkn6K)
 * [Online Resources And Data Sets](https://github.com/amnh/HackTheUniverse/wiki/Online-Resources-And-Data-Sets)
 * [Schedule of Events](https://github.com/amnh/HackTheUniverse/wiki/Schedule)
 * [Code of Conduct](https://github.com/amnh/HackTheUniverse/blob/master/README.md)
