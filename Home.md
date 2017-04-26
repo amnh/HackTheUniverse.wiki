@@ -1,4 +1,4 @@
-##Welcome To The Hack The Universe Challenge wiki!
+## Welcome To The Hack The Universe Challenge wiki!
 
 * [Challenges](https://github.com/amnh/HackTheUniverse/wiki/Challenges)
 * [Hackathon Project Repositories](https://github.com/HackTheUniverse)
