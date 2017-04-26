@@ -2,7 +2,7 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ---
 
-##Education challenges
+## Education challenges
 
 * [**Hall of the Universe Tour**](https://github.com/amnh/HackTheUniverse/wiki/Hall-of-the-Universe-Tour): Create an app that gives museum visitors a new experience in the Hall of the Universe. **(2 projects made)**
 
@@ -24,7 +24,7 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ---
 
-##Visualization challenges
+## Visualization challenges
 
 * [**NASA Missions**](https://github.com/amnh/HackTheUniverse/wiki/NASA-Missions): Create an app that layers NASA mission data on solar system data to visualize space missions. (difficult) **(5 projects made)**
 
@@ -40,7 +40,7 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ---
 
-##Toolkit for Digital Universe challenges
+## Toolkit for Digital Universe challenges
 
 * [**UI for DU**](https://github.com/amnh/HackTheUniverse/wiki/UI-for-DU): Create an improved user interface for navigating the Digital Universe. (difficult) **(3 projects made)**
 
@@ -58,6 +58,6 @@ All challenge pages are listed below. The challenges are in the categories of **
 
 ---
 
-##Wild Card challenges
+## Wild Card challenges
 
 * [**Wild Card**](https://github.com/amnh/HackTheUniverse/wiki/Wild-Card): Make anything you like related to space! **(5 projects made)**
