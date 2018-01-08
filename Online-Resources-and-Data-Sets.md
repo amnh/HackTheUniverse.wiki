@@ -1,6 +1,6 @@
 Below you will find a variety of online resources you can use in the various challenges.
 
-###Online Resources By Category
+### Online Resources By Category
 
 - [Dataset Resources](https://github.com/HacktheUniverse/Challenges/wiki/Dataset-Resources): This includes dataset locations, documentation on data formats, dataset APIs and their documentation, and programming libraries for various datasets.
 
