@@ -1,6 +1,6 @@
-###Schedule of Events
+### Schedule of Events
 
-####FRIDAY 
+#### FRIDAY 
 
 **6:00 - 7:00 PM:** Registration (First 50 hackers get something extra in their goodie bag - be on time!)
 <br>*81st Street Entrance*
@@ -13,7 +13,7 @@
 
 *OVERNIGHT HACK!*
 
-####SATURDAY 
+#### SATURDAY 
 
 **8:00 AM:** Sleeping areas need to be cleaned up and moved upstairs - the museum will open soon!
 <br>*Moved to Rose Center Classroom #1 on 2nd Floor*
@@ -30,7 +30,7 @@
 **1:00 - 5:00 PM:** Public programming, including Lightning Talks and some hands-on youth stations
 <br>*Feel free to take a quick break and sit in on a talk or try out a station if you’d like*
 
-####4:30 PM: HACKS SUBMITTED!
+#### 4:30 PM: HACKS SUBMITTED!
 <br>*You’ll have about an hour to get a snack and practice your pitch (2 minutes max!)*
 
 **4:30 PM:** Snack: smoothies and Kind bars
@@ -45,7 +45,7 @@
 
 ---
 
-####IMPORTANT NUMBERS
+#### IMPORTANT NUMBERS
 
 - Christina Wallace: (202) 674-8587
 - Edin Wall: (646) 342-9195
