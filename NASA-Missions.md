@@ -8,4 +8,4 @@
 
 ## Background
 
-NASA has numerous API and data endpoints available for anyone in the world to use for any purpose. The Digital Universe dataset can be used in conjunction with any of those resources to create great visualizations. Consider also looking at the [SPICE toolkit](a href="http://naif.jpl.nasa.gov/naif/toolkit.html) for positioning of planets and spacecrafts.
+NASA has numerous API and data endpoints available for anyone in the world to use for any purpose. The Digital Universe dataset can be used in conjunction with any of those resources to create great visualizations. Consider also looking at the [SPICE toolkit](http://naif.jpl.nasa.gov/naif/toolkit.html) for positioning of planets and spacecrafts.
