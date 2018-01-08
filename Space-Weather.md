@@ -1,7 +1,7 @@
-##Hackathon Projects
+## Hackathon Projects
 
 * No projects
 
-##Background
+## Background
 
 Take input as to date (current or any time in the future) and show the seasons on a particular planet.
