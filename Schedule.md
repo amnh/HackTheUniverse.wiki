@@ -1,5 +1,3 @@
-### Schedule of Events
-
 #### FRIDAY 
 
 **6:00 - 7:00 PM:** Registration (First 50 hackers get something extra in their goodie bag - be on time!)
