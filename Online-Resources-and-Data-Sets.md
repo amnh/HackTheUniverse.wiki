@@ -13,3 +13,5 @@ Below you will find a variety of online resources you can use in the various cha
 - [Miscellaneous Resources](https://github.com/HacktheUniverse/Challenges/wiki/Miscellaneous-Resources): Everything else! Information on challenges and solution ideas from NASA, the International Space Apps Challenge, Space Apps NYC, and other sources.
 
 Some of these links were compiled from Science Hack Day [APIs](http://sciencehackday.pbworks.com/w/page/24499518/APIs) and [Datasets](http://sciencehackday.pbworks.com/w/page/24500475/Datasets) as well as the [Astrobetter Wiki](http://www.astrobetter.com/wiki/Wiki+Home).
+
+Please take part in [Team brainstorming and discussion!](https://github.com/amnh/HackTheUniverse/wiki/Team-Brainstorming-and-Discussion!)
