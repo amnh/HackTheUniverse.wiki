@@ -41,7 +41,7 @@
 ### VOTable resources
 
 - <a href="http://www.ivoa.net/documents/VOTable/20091130/REC-VOTable-1.2.html" target="_blank">XML definition</a> from <a href="http://www.ivoa.net/" target="_blank">IVOA</a>
-- <a href="https://atpy.readthedocs.io/en/stable/" target="_blank">ATpy</a>, <a href="http://python4astronomers.github.io/" target="_blank">python4astronomers</a>, <a href="http://www.astropython.org/resource/2013/2/astropy" target="_blank">astropy</a>, <a href="http://www.astropython.org/resource/2013/10/PyVO" target="_blank">PyVO</a> from <a href="http://www.astropython.org/" target="_blank">Astropython</a>
+- <a href="https://atpy.readthedocs.io/en/stable/" target="_blank">ATpy</a>, <a href="http://python4astronomers.github.io/" target="_blank">python4astronomers</a>, <a href="http://www.astropython.org/resource/2013/2/astropy" target="_blank">astropy</a>, <a href="https://pyvo.readthedocs.io/en/latest/" target="_blank">PyVO</a> from <a href="http://www.astropython.org/" target="_blank">Astropython</a>
 - <a href="http://www.astropython.org/tag/votable" target="_blank">VOTable tagged posts</a> from <a href="http://www.astropython.org/" target="_blank">Astropython</a>
 - <a href="http://heasarc.gsfc.nasa.gov/docs/archive/vo/" target="_blank">VO-enabled services</a> from NASA High Energy Astrophysics Science Archive Research Center (<a href="http://heasarc.gsfc.nasa.gov/" target="_blank">HEASARC</a>)
 - <a href="http://www.usvao.org/science-tools-services/voclient/" target="_blank">VOClient</a> from the U.S. Virtual Astronomical Observatory (<a href="http://www.usvao.org/" target="_blank">VAO</a>)
