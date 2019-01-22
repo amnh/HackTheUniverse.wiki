@@ -8,7 +8,7 @@ Below you will find a variety of online resources you can use in the various cha
 
 - [General Programming Resources](https://github.com/amnh/HackTheUniverse/wiki/General-Programming-Resources): Resources here for various programming language references
 
-- [Astronomy And Astrophysics Resources](https://github.com/HacktheUniverse/Challenges/wiki/Astronomy-And-Astrophysics-Resources): Various resources for information about astronomy and astrophysics, including generic toolkits and programming libraries
+- [Astronomy And Astrophysics Resources](https://github.com/amnh/HackTheUniverse/wiki/Astronomy-And-Astrophysics-Resources): Various resources for information about astronomy and astrophysics, including generic toolkits and programming libraries
 
 - [Miscellaneous Resources](https://github.com/HacktheUniverse/Challenges/wiki/Miscellaneous-Resources): Everything else! Information on challenges and solution ideas from NASA, the International Space Apps Challenge, Space Apps NYC, and other sources.
 
