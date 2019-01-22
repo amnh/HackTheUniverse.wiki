@@ -4,7 +4,7 @@ Below you will find a variety of online resources you can use in the various cha
 
 - [Dataset Resources](https://github.com/HacktheUniverse/Challenges/wiki/Dataset-Resources): This includes dataset locations, documentation on data formats, dataset APIs and their documentation, and programming libraries for various datasets.
 
-- [UI, Image, And Graphics Programming Resources](https://github.com/HacktheUniverse/Challenges/wiki/UI-Image-And-Graphics-Programming-Resources): Including links to Oculus, LEAP, d3, Processing, Kinect, and other user interface and graphics programming related resources. 
+- [UI, Image, And Graphics Programming Resources](https://github.com/amnh/HackTheUniverse/wiki/UI-Image-And-Graphics-Programming-Resources): Including links to Oculus, LEAP, d3, Processing, Kinect, and other user interface and graphics programming related resources. 
 
 - [General Programming Resources](https://github.com/HacktheUniverse/Challenges/wiki/General-Programming-Resources): Resources here for various programming language references
 
