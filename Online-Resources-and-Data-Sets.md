@@ -6,7 +6,7 @@ Below you will find a variety of online resources you can use in the various cha
 
 - [UI, Image, And Graphics Programming Resources](https://github.com/amnh/HackTheUniverse/wiki/UI-Image-And-Graphics-Programming-Resources): Including links to Oculus, LEAP, d3, Processing, Kinect, and other user interface and graphics programming related resources. 
 
-- [General Programming Resources](https://github.com/HacktheUniverse/Challenges/wiki/General-Programming-Resources): Resources here for various programming language references
+- [General Programming Resources](https://github.com/amnh/HackTheUniverse/wiki/General-Programming-Resources): Resources here for various programming language references
 
 - [Astronomy And Astrophysics Resources](https://github.com/HacktheUniverse/Challenges/wiki/Astronomy-And-Astrophysics-Resources): Various resources for information about astronomy and astrophysics, including generic toolkits and programming libraries
 
