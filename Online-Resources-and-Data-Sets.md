@@ -10,7 +10,7 @@ Below you will find a variety of online resources you can use in the various cha
 
 - [Astronomy And Astrophysics Resources](https://github.com/amnh/HackTheUniverse/wiki/Astronomy-And-Astrophysics-Resources): Various resources for information about astronomy and astrophysics, including generic toolkits and programming libraries
 
-- [Miscellaneous Resources](https://github.com/HacktheUniverse/Challenges/wiki/Miscellaneous-Resources): Everything else! Information on challenges and solution ideas from NASA, the International Space Apps Challenge, Space Apps NYC, and other sources.
+- [Miscellaneous Resources](https://github.com/amnh/HackTheUniverse/wiki/Miscellaneous-Resources): Everything else! Information on challenges and solution ideas from NASA, the International Space Apps Challenge, Space Apps NYC, and other sources.
 
 Some of these links were compiled from Science Hack Day [APIs](http://sciencehackday.pbworks.com/w/page/24499518/APIs) and [Datasets](http://sciencehackday.pbworks.com/w/page/24500475/Datasets) as well as the [Astrobetter Wiki](http://www.astrobetter.com/wiki/Wiki+Home).
 
