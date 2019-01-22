@@ -10,7 +10,7 @@
 - <a href="http://fermi.gsfc.nasa.gov/ssc/data/access/">Fermi Gamma-ray Space Telescope</a> (gamma ray)
 - <a href="http://cas.sdss.org/dr7/en/">Sloan Digital Sky Survey</a> (optical)
 - <a href="http://catalog.data.gov/dataset?q=astronomy">U.S. astronomy datasets</a> (via Data.gov)
-- <a href="http://archive.stsci.edu/missions.html">MAST archive</a> (The Multimission Archive at STScI supports a variety of astronomical data archives, with a primary focus on scientifically related data sets in the optical, ultraviolet, and near-infrared parts of the spectrum <a href="http://www.goldrushamerica.com/">Gold Parties</a>) 
+- <a href="http://archive.stsci.edu/missions.html">MAST archive</a> (The Multimission Archive at STScI supports a variety of astronomical data archives, with a primary focus on scientifically related data sets in the optical, ultraviolet, and near-infrared parts of the spectrum) 
 - <a href="http://www.star.bristol.ac.uk/~mbt/stil/" target="_blank">Starlink Tables Infrastructure Library (STIL)</A> - Generic Java Table Handling for Astronomy
 - <a href="http://www.star.bris.ac.uk/~mbt/stilts/" target="_blank">STILTS</a> - The STIL Tool Set is a set of command-line tools based on STIL
 - <a href="http://setiquest.org/join-the-quest/data-api">SETI Institute Data</a> - they've just announced upcoming APIs for some of their data.
