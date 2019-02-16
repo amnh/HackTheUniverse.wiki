@@ -34,4 +34,4 @@
 
 ### [Home](https://github.com/amnh/HackTheUniverse/wiki)
 
-![](https://github.com/amnh/HackTheUniverse/blob/master/images/universe.png)
+![](https://github.com/amnh/HackTheUniverse/blob/master/images/9373468.png)
