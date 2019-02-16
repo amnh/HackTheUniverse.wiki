@@ -29,8 +29,8 @@
 ### [Museum Stakeholders](https://github.com/amnh/HackTheUniverse/wiki/Museum-Stakeholders)
 
 * [**Brian Abbott**](https://github.com/amnh/HackTheUniverse/wiki/Brian-Abbott)
-* [**Vivian Trakinski**](https://github.com/amnh/HackTheUniverse/wiki/Aki-Watanabe)
-* [**Carter Emmart**](https://github.com/amnh/HackTheUniverse/wiki/Aki-Watanabe)
+* [**Vivian Trakinski**](https://github.com/amnh/HackTheUniverse/wiki/Vivian-Trakinski)
+* [**Carter Emmart**](https://github.com/amnh/HackTheUniverse/wiki/Carter-Emmart)
 
 ### [Home](https://github.com/amnh/HackTheUniverse/wiki)
 
